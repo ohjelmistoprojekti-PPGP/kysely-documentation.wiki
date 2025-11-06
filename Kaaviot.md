@@ -3,17 +3,19 @@ Alla tarvittavat kaaviot valokuvina sekä .drawio -muodossa.
 ***
 
 ### Käsitekaavio
-[kysely-kasitekaavio.drawio](https://github.com/user-attachments/files/23102477/kysely-kasitekaavio.drawio)<br><br>
-<img width="411" height="160" alt="kysely-kasitekaavio" src="https://github.com/user-attachments/assets/63f6b6ac-eaaa-4ee8-831c-afb4706e83f0" />
+[survey-kasitekaavio.drawio](https://github.com/user-attachments/files/23386688/survey-kasitekaavio.drawio)
+<img width="441" height="216" alt="survey-kasitekaavio" src="https://github.com/user-attachments/assets/4192bab7-f090-475e-8484-987a7c838536" />
+
 
 ***
 
 ### Tietokantakaavio
-[kysely-tietokantakaavio.drawio](https://github.com/user-attachments/files/23102478/kysely-tietokantakaavio.drawio)<br><br>
-<img width="411" height="186" alt="kysely-tietokantakaavio" src="https://github.com/user-attachments/assets/e060ff1e-386d-48c7-bd24-966fe3d2de04" />
+[survey-tietokantakaavio.drawio](https://github.com/user-attachments/files/23386684/survey-tietokantakaavio.drawio)
+<img width="421" height="347" alt="survey-tietokantakaavio" src="https://github.com/user-attachments/assets/e084b7c8-cf07-440b-8b76-ed9e7d1c84ee" />
 
 ***
 
 ### Javakaavio
-[kysely-javakaavio.drawio](https://github.com/user-attachments/files/23102476/kysely-javakaavio.drawio)<br><br>
-<img width="451" height="551" alt="kysely-javakaavio" src="https://github.com/user-attachments/assets/88efdfe7-266d-4c3f-88dd-3f797a04056e" />
+[survey-javakaavio.drawio](https://github.com/user-attachments/files/23386674/survey-javakaavio.drawio)
+<img width="658" height="671" alt="survey-javakaavio" src="https://github.com/user-attachments/assets/f8b08ddc-72de-4286-9e24-820026141319" />
+
