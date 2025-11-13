@@ -1,4 +1,4 @@
-Alla tarvittavat kaaviot valokuvina
+Alla tarvittavat kaaviot valokuvina.
 
 ***
 
