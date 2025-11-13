@@ -1,4 +1,4 @@
-Alla tarvittavat kaaviot valokuvina sekä .drawio -muodossa.
+Alla tarvittavat kaaviot valokuvina
 
 ***
 
@@ -13,11 +13,11 @@ Alla tarvittavat kaaviot valokuvina sekä .drawio -muodossa.
 [survey-tietokantakaavio.drawio](https://github.com/user-attachments/files/23386684/survey-tietokantakaavio.drawio)
 <img width="421" height="347" alt="survey-tietokantakaavio" src="https://github.com/user-attachments/assets/e084b7c8-cf07-440b-8b76-ed9e7d1c84ee" />
 
-***
 
+***
 ### Javakaavio
-[survey-javakaavio.drawio](https://github.com/user-attachments/files/23386674/survey-javakaavio.drawio)
-<img width="658" height="671" alt="survey-javakaavio" src="https://github.com/user-attachments/assets/f8b08ddc-72de-4286-9e24-820026141319" />
+<img width="682" height="671" alt="survey-javakaavio" src="https://github.com/user-attachments/assets/678c2b86-8311-4cdc-81ab-8fc2191fd7c6" />
+
 
 ***
 ### Komponenttikaavio
