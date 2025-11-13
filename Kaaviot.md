@@ -19,3 +19,7 @@ Alla tarvittavat kaaviot valokuvina sekä .drawio -muodossa.
 [survey-javakaavio.drawio](https://github.com/user-attachments/files/23386674/survey-javakaavio.drawio)
 <img width="658" height="671" alt="survey-javakaavio" src="https://github.com/user-attachments/assets/f8b08ddc-72de-4286-9e24-820026141319" />
 
+***
+### Komponenttikaavio
+<img width="1031" height="515" alt="komponenttikaavio" src="https://github.com/user-attachments/assets/abc4121b-99b4-4380-bf5c-4bd547d005d9" />
+
