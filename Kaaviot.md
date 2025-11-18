@@ -3,18 +3,17 @@ Alla tarvittavat kaaviot valokuvina.
 ***
 
 ### Käsitekaavio
-<img width="441" height="216" alt="survey-kasitekaavio" src="https://github.com/user-attachments/assets/4192bab7-f090-475e-8484-987a7c838536" />
-
+<img width="411" height="212" alt="survey-kasitekaavio" src="https://github.com/user-attachments/assets/e40eec97-b158-423c-a71a-2ee63db0b606" />
 
 ***
 
 ### Tietokantakaavio
-<img width="421" height="347" alt="survey-tietokantakaavio" src="https://github.com/user-attachments/assets/e084b7c8-cf07-440b-8b76-ed9e7d1c84ee" />
-
+<img width="421" height="314" alt="survey-tietokantakaavio" src="https://github.com/user-attachments/assets/fea88f6d-b9af-4cca-aee7-d866d0afa30c" />
 
 ***
 ### Javakaavio
-<img width="682" height="671" alt="survey-javakaavio" src="https://github.com/user-attachments/assets/678c2b86-8311-4cdc-81ab-8fc2191fd7c6" />
+<img width="681" height="671" alt="survey-javakaavio" src="https://github.com/user-attachments/assets/6139b4f5-44a3-46eb-a6bc-981a63d5bcdb" />
+
 
 
 ***
