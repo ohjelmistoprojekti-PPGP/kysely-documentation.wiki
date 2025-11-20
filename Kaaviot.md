@@ -18,5 +18,5 @@ Alla tarvittavat kaaviot valokuvina.
 
 ***
 ### Komponenttikaavio
-<img width="1031" height="515" alt="komponenttikaavio" src="https://github.com/user-attachments/assets/abc4121b-99b4-4380-bf5c-4bd547d005d9" />
+<img width="401" height="559" alt="survey-komponenttikaavio" src="https://github.com/user-attachments/assets/22d9331e-2323-41f1-9a23-572797c21936" />
 
