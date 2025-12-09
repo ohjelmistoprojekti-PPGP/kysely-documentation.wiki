@@ -7,9 +7,9 @@ Alla tarvittavat kaaviot valokuvina.
 
 
 ***
-
 ### Tietokantakaavio
-<img width="421" height="342" alt="survey-tietokantakaavio" src="https://github.com/user-attachments/assets/7e0dddb8-30db-459a-8093-645e0252ad34" />
+<img width="761" height="299" alt="survey-tietokantakaavio" src="https://github.com/user-attachments/assets/3c100f6f-deb0-4b28-acd1-d2d247c73f61" />
+
 
 ***
 ### Javakaavio
@@ -20,5 +20,3 @@ Alla tarvittavat kaaviot valokuvina.
 ***
 ### Komponenttikaavio
 <img width="402" height="600" alt="survey-komponenttikaavio" src="https://github.com/user-attachments/assets/14dc07c7-66d8-4129-991b-e879528fd1cf" />
-
-
